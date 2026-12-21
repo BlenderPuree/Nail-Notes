@@ -1,0 +1,23 @@
+{
+  "name": "fillbook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "sample": "node scripts/sample-data.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@fontsource-variable/albert-sans": "^5.3.1",
+    "@fontsource/sansita": "^5.3.1",
+    "@vercel/blob": "^3.0.1",
+    "next": "^16.5.3",
+    "nodemailer": "^10.6.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
